@@ -1,0 +1,67 @@
+export const skills: SkillRecord[] = [
+  {
+    id: "skill-001",
+    title: "TaskFlow Agent",
+    slug: "taskflow-agent",
+    description:
+      "A workflow automation agent that orchestrates tasks across calendars, emails, and project boards.",
+    category: "automation",
+    tags: ["workflow", "automation", "productivity"],
+    installCommand: "npm install @skild/taskflow-agent",
+    createdAt: "2025-11-01T12:00:00.000Z",
+    authorClerkId: "clerk_7x92a1",
+    authorEmail: "team@skild.dev",
+  },
+  {
+    id: "skill-002",
+    title: "DataScout",
+    slug: "datascout",
+    description:
+      "An agent that analyzes datasets, generates summaries, and suggests visualizations for reporting.",
+    category: "data",
+    tags: ["data-analysis", "reporting", "insights"],
+    installCommand: "npm install @skild/datascout",
+    createdAt: "2025-12-15T08:30:00.000Z",
+    authorClerkId: "clerk_3b58ef",
+    authorEmail: "hello@skild.dev",
+  },
+  {
+    id: "skill-003",
+    title: "InboxPilot",
+    slug: "inboxpilot",
+    description:
+      "A smart email agent that categorizes incoming mail, drafts replies, and schedules follow-ups automatically.",
+    category: "assistant",
+    tags: ["email", "assistant", "productivity"],
+    installCommand: "npm install @skild/inboxpilot",
+    createdAt: "2026-01-20T14:45:00.000Z",
+    authorClerkId: "clerk_zq21nt",
+    authorEmail: "support@skild.dev",
+  },
+  {
+    id: "skill-004",
+    title: "PromptForge",
+    slug: "promptforge",
+    description:
+      "A creative prompt engineering tool that generates, refines, and tests prompts for large language models.",
+    category: "tooling",
+    tags: ["prompt-engineering", "ai-tools", "creativity"],
+    installCommand: "npm install @skild/promptforge",
+    createdAt: "2026-02-10T09:10:00.000Z",
+    authorClerkId: "clerk_9j64mk",
+    authorEmail: "devs@skild.dev",
+  },
+  {
+    id: "skill-005",
+    title: "GuardWatch",
+    slug: "guardwatch",
+    description:
+      "A security monitoring agent that scans application logs, detects anomalies, and issues alerts to teams.",
+    category: "security",
+    tags: ["security", "monitoring", "alerts"],
+    installCommand: "npm install @skild/guardwatch",
+    createdAt: null,
+    authorClerkId: null,
+    authorEmail: null,
+  },
+];
